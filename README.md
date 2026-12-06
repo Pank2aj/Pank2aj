@@ -3,6 +3,7 @@
 🎓 BCA (AI/DS) student at Graphic Era Hill University, Haldwani
 🌱 Currently learning: Python
 🎯 Goal: AI/Data Science internships
+
 📫 Reach me: [22suyalpankaj@gmail.com]
 
 ## 🛠 Skills
