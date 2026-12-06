@@ -1,4 +1,16 @@
-## Hi there 👋
+# Hi, I'm Pankaj suyal 👋
+
+🎓 BCA (AI/DS) student at Graphic Era Hill University, Haldwani
+🌱 Currently learning: Python
+🎯 Goal: AI/Data Science internships
+📫 Reach me: [22suyalpankaj@gmail.com]
+
+## 🛠 Skills
+- Python (learning)
+- Git & GitHub (learning)
+
+## 📌 Projects
+Coming soon. Python practice projects are on the way! 🚀
 
 <!--
 **Pank2aj/Pank2aj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
